@@ -45,7 +45,8 @@
             "minSdkVersion": 26
           }
         }
-      ]
+      ],
+      "./plugins/with-cmake-version"
     ],
     "experiments": {
       "typedRoutes": true,
